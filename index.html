@@ -29,6 +29,7 @@ body {
   top:0; left:0;
   background-size: cover;       /* FULL SCREEN */
   background-position: center;  /* CENTER ALIGN */
+  background-repeat: no-repeat;
   animation:fadeIn 1s;
 }
 
@@ -98,30 +99,30 @@ input:focus{ outline:none; border-color:#ff5f9e;}
 <body>
 
 <!-- Background Music -->
-<audio id="bgMusic" src="birthday_music.mp3" autoplay loop></audio>
+<audio id="bgMusic" src="assets/birthday_music.mp3" autoplay loop></audio>
 
 <!-- PAGE 1 -->
-<div class="page" id="page1" style="background-image:url('bg1.jpg');">
-  <h1>🎉  Gurru G! Today is Your Birthday Hmmmm😁 🎂</h1>
-  <img src="pic1.jpg" class="photo">
+<div class="page" id="page1" style="background-image:url('assets/bg1.jpg');">
+  <h1>🎉 Gurru G! Itz Your Birthday Hmmmm😁 🎂</h1>
+  <img src="assets/pic1.jpg" class="photo">
 </div>
 
 <!-- PAGE 2 -->
-<div class="page" id="page2" style="background-image:url('bg2.jpg'); display:none;">
+<div class="page" id="page2" style="background-image:url('assets/bg2.jpg'); display:none;">
   <h2>If you want your birthday wish, answer some questions 💌</h2>
-  <img src="pic2.jpg" class="photo">
+  <img src="assets/pic2.jpg" class="photo">
 </div>
 
 <!-- QUESTION PAGE -->
-<div class="page" id="questionPage" style="display:none; background-image:url('bg3.jpg');">
+<div class="page" id="questionPage" style="display:none; background-image:url('assets/bg3.jpg');">
   <h3 id="questionText"></h3>
   <input type="text" id="answerInput" placeholder="Type your answer here">
   <button onclick="submitAnswer()">Next</button>
-  <img src="pic3.jpg" class="photo">
+  <img src="assets/pic3.jpg" class="photo">
 </div>
 
 <!-- FUNNY PAGE -->
-<div class="page" id="funnyPage" style="display:none; background-image:url('funny_bg.jpg');">
+<div class="page" id="funnyPage" style="display:none; background-image:url('assets/funny_bg.jpg');">
   <h2>You give answers for yourself 😜😂🎉</h2>
   <div>
     <span class="funny-emoji">🤣</span>
@@ -130,13 +131,13 @@ input:focus{ outline:none; border-color:#ff5f9e;}
     <span class="funny-emoji">😂</span>
     <span class="funny-emoji">🥳</span>
   </div>
-  <img src="funny_pic.jpg" class="photo">
+  <img src="assets/funny_pic.jpg" class="photo">
 </div>
 
 <!-- LAST PAGE -->
-<div class="page" id="lastPage" style="display:none; background-image:url('balloons_bg.jpg');">
+<div class="page" id="lastPage" style="display:none; background-image:url('assets/balloons_bg.jpg');">
   <h1>🎂 Happy Birthday 🎉💖</h1>
-  <img src="teacher.jpg" class="photo">
+  <img src="assets/teacher.jpg" class="photo">
   <div class="answers" id="finalWish"></div>
 </div>
 
@@ -156,12 +157,12 @@ setTimeout(()=>{ document.getElementById('page2').style.display='none'; document
 
 // Questions
 const questions=[
-  "Q1. Your full name?",
-  "Q2. Your nickname in my phone?",
-  "Q3. Since which year have we known each other?",
-  "Q4. Apart from 'no,' which habit of mine do you dislike the most?",
-  "Q5. A memorable teaching-related moment?",
-  "Q6. How old are you today (optional)?"
+  "Q1. Your full name😄?",
+  "Q2. Your nickname in my phone😁?",
+  "Q3. Since which year have we known each other🤔?",
+  "Q4. Apart from 'no,' which habit of mine do you dislike the most😓?",
+  "Q5. A memorable teaching-related moment☺️?",
+  "Q6. How old are you today (Be Honest👀)?"
 ];
 let currentQ=0;
 let answers=[];
@@ -189,7 +190,7 @@ function showFinalPage(){
   document.getElementById('lastPage').style.display='flex';
   
   let wishText=`<b>Respected Sir ${answers[0]},</b><br><br>
-  On this beautiful day, I wish you a very Happy Birthday 🎉💐<br>
+  On this beautiful day, I wish you a very Happy Birthday Ustaad G 🎉💐<br>
   Your wisdom, patience, and kindness make you truly special.<br>
   You are not just a teacher, but a guide and inspiration 💖<br><br>
   May Allah grant you long life, good health, and endless happiness.<br><br>
@@ -233,6 +234,7 @@ function createConfetti(count){
 </script>
 </body>
 </html>
+
 
 
 
